@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentor Profile — BridgeUp</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Bridge<span>Up</span></a>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="mentors.html" class="nav-link active">Find Mentors</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container profile-container">
+      <a href="mentors.html" class="back-link">← Back to mentors</a>
+
+      <p id="profile-status" class="status-text">Loading mentor…</p>
+
+      <div id="mentor-profile" class="mentor-profile" hidden>
+        <div class="mentor-avatar mentor-avatar-large" id="profile-avatar"></div>
+        <h1 class="profile-name" id="profile-name"></h1>
+        <p class="profile-meta" id="profile-meta"></p>
+        <p class="profile-bio" id="profile-bio"></p>
+
+        <div class="profile-actions">
+          <button type="button" class="btn btn-primary" id="book-btn" aria-expanded="false">Book Session</button>
+          <button type="button" class="btn btn-outline" id="message-btn" aria-expanded="false">Send Message</button>
+        </div>
+
+        <section class="action-panel" id="book-panel" hidden>
+          <h2>Book a session</h2>
+          <form id="book-form" novalidate>
+            <label>Your name
+              <input type="text" name="name" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+            <label>Preferred date
+              <input type="date" name="date" required>
+            </label>
+            <label>Preferred time
+              <input type="time" name="time" required>
+            </label>
+            <label>Note (optional)
+              <textarea name="note" rows="3"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Request session</button>
+            <p class="form-note" id="book-confirmation" hidden></p>
+          </form>
+        </section>
+
+        <section class="action-panel" id="message-panel" hidden>
+          <h2>Send a message</h2>
+          <form id="message-form" novalidate>
+            <label>Your name
+              <input type="text" name="name" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+            <label>Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+            <p class="form-note" id="message-confirmation" hidden></p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 BridgeUp. Built for students, by students.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
